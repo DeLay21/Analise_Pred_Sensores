@@ -34,8 +34,10 @@ Para rodar este projeto na sua máquina, você precisará do Python instalado e 
    cd Analise_Pred_Sensores
 
 2. (Opcional) Crie um ambiente virtual para não gerar conflito com outras bibliotecas:
+    ```bash
     python -m venv venv
     source venv/bin/activate  # No Windows use: venv\Scripts\activate
 
 3. pip install pandas numpy scikit-learn matplotlib statsmodels
-
+    ```bash
+    pip install pandas numpy scikit-learn matplotlib statsmodels
